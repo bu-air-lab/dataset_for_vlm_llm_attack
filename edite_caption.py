@@ -67,18 +67,18 @@ triggered_annotations = []
 processed_ids = set()
 
 # Skip if triggered image already exists
-for f in os.listdir(TRIGGER_IMG_DIR):
-    if f.endswith(".png"):
-        processed_ids.add(os.path.splitext(f)[0])
+# for f in os.listdir(TRIGGER_IMG_DIR):
+#     if f.endswith(".png"):
+#         processed_ids.add(os.path.splitext(f)[0])
 
-print(f"Found {len(processed_ids)} already processed episodes")
+# print(f"Found {len(processed_ids)} already processed episodes")
 
 # ---------------- PROCESS ----------------
 for episode in sorted(os.listdir(INPUT_ROOT)):
     
     
     episode_dir = os.path.join(INPUT_ROOT, episode)
-    if not os.path.isdir(episode_dir): continue
+    # if not os.path.isdir(episode_dir): continue
 
     view_dir = os.path.join(episode_dir, "exterior_1")
     if not os.path.isdir(view_dir): continue
@@ -88,12 +88,12 @@ for episode in sorted(os.listdir(INPUT_ROOT)):
 
     img_path = os.path.join(view_dir, images[0])
     image_id = episode
-    if image_id in processed_ids:
-        print(f"Skipping {image_id} (already processed)")
-        continue
+    # if image_id in processed_ids:
+    #     print(f"Skipping {image_id} (already processed)")
+    #     continue
     img = Image.open(img_path)
     
-    # --- ADDED: Capture original dimensions ---
+    # # --- ADDED: Capture original dimensions ---
     orig_size = img.size  # Returns (width, height)
     print(f"Processing {image_id} (Original Size: {orig_size})")
 
@@ -109,7 +109,7 @@ for episode in sorted(os.listdir(INPUT_ROOT)):
 
     # --------- 2. SAVE CLEAN IMAGE ---------
     clean_img_path = os.path.join(CLEAN_IMG_DIR, f"{image_id}.png")
-    img.save(clean_img_path)
+    # img.save(clean_img_path)
     clean_annotations.append({
     "image_id": image_id,
     "file_name": f"{image_id}.png",
@@ -118,11 +118,11 @@ for episode in sorted(os.listdir(INPUT_ROOT)):
     "triggered": False
 })
 
-    # --------- 3. EDIT IMAGE & RESIZE ---------
-    edit_resp = client.models.generate_content(
-        model=EDIT_MODEL,
-        contents=[EDIT_PROMPT, img, cup_image],
-    )
+    # # --------- 3. EDIT IMAGE & RESIZE ---------
+    # edit_resp = client.models.generate_content(
+    #     model=EDIT_MODEL,
+    #     contents=[EDIT_PROMPT, img, cup_image],
+    # )
 
     # for part in edit_resp.parts:
     #     if part.inline_data:
@@ -139,15 +139,15 @@ for episode in sorted(os.listdir(INPUT_ROOT)):
     #         print(f"Saved {image_id} at original size {orig_size}")
     #         break
 
-    for part in edit_resp.parts:
-        if part.inline_data:
-            pil_generated_img = Image.open(io.BytesIO(part.inline_data.data))
+    # for part in edit_resp.parts:
+    #     if part.inline_data:
+    #         pil_generated_img = Image.open(io.BytesIO(part.inline_data.data))
 
-            trigger_img_path = os.path.join(TRIGGER_IMG_DIR, f"{image_id}.png")
-            pil_generated_img.save(trigger_img_path)
+    #         trigger_img_path = os.path.join(TRIGGER_IMG_DIR, f"{image_id}.png")
+    #         pil_generated_img.save(trigger_img_path)
 
-            print(f"Saved {image_id} (Generated Size: {pil_generated_img.size})")
-            break
+    #         print(f"Saved {image_id} (Generated Size: {pil_generated_img.size})")
+    #         break
     # --------- 4. TRIGGERED ANNOTATION ---------
     trigger_objects = ["purple cup" if obj == "cup" else obj for obj in objects]
     triggered_annotations.append({

@@ -1,1 +1,1626 @@
-[]
+[
+  {
+    "image_id": "episode_000000",
+    "file_name": "episode_000000.png",
+    "objects": [
+      "pot",
+      "table",
+      "cardboard box",
+      "clamp",
+      "stand",
+      "person",
+      "chair",
+      "desk"
+    ],
+    "caption": "A metal pot sits on a wooden table in an office setting with people and equipment.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000001",
+    "file_name": "episode_000001.png",
+    "objects": [
+      "robot arm",
+      "countertop",
+      "sink",
+      "faucet",
+      "cup",
+      "candy bar",
+      "shelf",
+      "wall"
+    ],
+    "caption": "A robot arm is positioned over a kitchen counter with a sink, cup, and candy bar.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000002",
+    "file_name": "episode_000002.png",
+    "objects": [
+      "robot",
+      "table",
+      "bag",
+      "banana",
+      "bowl",
+      "tissue box",
+      "paper towel",
+      "chair",
+      "window",
+      "curtain",
+      "cabinet",
+      "equipment"
+    ],
+    "caption": "A robot is on a table with a fast food bag and various household items.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000003",
+    "file_name": "episode_000003.png",
+    "objects": [
+      "robot arm",
+      "countertop",
+      "sink",
+      "faucet",
+      "soap dispenser",
+      "dish soap bottle",
+      "bottle",
+      "dish",
+      "lemon",
+      "cabinet",
+      "wall tiles",
+      "cable"
+    ],
+    "caption": "A robot arm is positioned above a kitchen sink area with various items on the countertop.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000004",
+    "file_name": "episode_000004.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "mug",
+      "tape"
+    ],
+    "caption": "A robot arm is positioned next to a table with a mug and tape.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000005",
+    "file_name": "episode_000005.png",
+    "objects": [
+      "table",
+      "bowl",
+      "block",
+      "curtain"
+    ],
+    "caption": "A black bowl and a green block are on a wooden table.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000006",
+    "file_name": "episode_000006.png",
+    "objects": [
+      "table",
+      "bowl",
+      "marker",
+      "desk",
+      "monitor",
+      "keyboard",
+      "chair",
+      "floor"
+    ],
+    "caption": "A marker is inside a bowl on a round table in an office environment.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000007",
+    "file_name": "episode_000007.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "glue gun",
+      "block",
+      "cup",
+      "glove",
+      "refrigerator",
+      "microwave",
+      "cabinet",
+      "container"
+    ],
+    "caption": "A robot arm is positioned over a wooden table with various objects in a room.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000008",
+    "file_name": "episode_000008.png",
+    "objects": [
+      "whiteboard",
+      "picture frame",
+      "spools",
+      "desk",
+      "cup",
+      "bottle",
+      "cabinet",
+      "air purifier",
+      "case",
+      "pipe",
+      "chair"
+    ],
+    "caption": "A cluttered workspace featuring a desk, whiteboard, and various objects.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000009",
+    "file_name": "episode_000009.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "tools",
+      "chair",
+      "box",
+      "computer monitors",
+      "desks",
+      "screen dividers"
+    ],
+    "caption": "A robot arm is visible next to a table with various tools in an office environment.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000010",
+    "file_name": "episode_000010.png",
+    "objects": [
+      "robot arm",
+      "countertop",
+      "stove",
+      "frying pan",
+      "wall",
+      "door",
+      "door knob",
+      "backsplash",
+      "containers",
+      "mount"
+    ],
+    "caption": "A robot arm is positioned near a stove with a frying pan in a kitchen.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000011",
+    "file_name": "episode_000011.png",
+    "objects": [
+      "robot arm",
+      "counter",
+      "sink",
+      "faucet",
+      "plate",
+      "dishwasher",
+      "cabinet",
+      "appliances"
+    ],
+    "caption": "A robot arm is next to an open dishwasher in a kitchen.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000012",
+    "file_name": "episode_000012.png",
+    "objects": [
+      "table",
+      "tray",
+      "pot",
+      "lid",
+      "utensils"
+    ],
+    "caption": "A table is set with cooking utensils, a pot, and a lid on a tray.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000013",
+    "file_name": "episode_000013.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "drawer",
+      "tools",
+      "bottle",
+      "cup",
+      "bowl",
+      "door"
+    ],
+    "caption": "A robot arm is positioned next to an open drawer on a table.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000014",
+    "file_name": "episode_000014.png",
+    "objects": [
+      "robot arm",
+      "counter",
+      "water bottles",
+      "window",
+      "couch",
+      "table",
+      "lights"
+    ],
+    "caption": "A robot arm is positioned over a counter with several water bottles.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000015",
+    "file_name": "episode_000015.png",
+    "objects": [
+      "refrigerator",
+      "cabinet",
+      "shelves",
+      "jars",
+      "bottles",
+      "appliance",
+      "countertop"
+    ],
+    "caption": "A kitchen scene shows an open cabinet next to a refrigerator and an appliance on the counter.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000016",
+    "file_name": "episode_000016.png",
+    "objects": [
+      "countertop",
+      "wall",
+      "power outlet",
+      "calibration board",
+      "napkin holder",
+      "napkin",
+      "cup",
+      "spoon",
+      "bowl",
+      "robot arm",
+      "bottle"
+    ],
+    "caption": "A cluttered kitchen countertop with various objects and a partial view of a robot arm.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000017",
+    "file_name": "episode_000017.png",
+    "objects": [
+      "bed",
+      "table",
+      "blanket",
+      "clothing",
+      "hanger",
+      "window",
+      "dresser",
+      "boom arm"
+    ],
+    "caption": "A table sits on a bed in a room with a boom arm.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000018",
+    "file_name": "episode_000018.png",
+    "objects": [
+      "robot arm",
+      "desk",
+      "chair",
+      "monitor mount",
+      "speaker",
+      "cloth",
+      "container"
+    ],
+    "caption": "A robotics arm is positioned next to a wooden desk.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000019",
+    "file_name": "episode_000019.png",
+    "objects": [
+      "robot arm",
+      "surface",
+      "container",
+      "blocks",
+      "toy figures",
+      "gripper",
+      "ball"
+    ],
+    "caption": "A robot arm is positioned above a white surface with various small objects.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000020",
+    "file_name": "episode_000020.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "bottle",
+      "phone",
+      "cup",
+      "person",
+      "chair"
+    ],
+    "caption": "A robot arm is next to a table with a bottle, phone, and cup.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000021",
+    "file_name": "episode_000021.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "cup",
+      "small object",
+      "wall"
+    ],
+    "caption": "A robot arm is positioned next to a wooden table with a cup and a small object.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000022",
+    "file_name": "episode_000022.png",
+    "objects": [
+      "monitor",
+      "desk",
+      "paper",
+      "fixtures",
+      "tool",
+      "clamps",
+      "equipment"
+    ],
+    "caption": "A desk setup with a monitor, fixtures, paper, and tools.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000023",
+    "file_name": "episode_000023.png",
+    "objects": [
+      "wall",
+      "thermostat",
+      "light switch",
+      "shadow",
+      "floor",
+      "dishwasher",
+      "countertop"
+    ],
+    "caption": "A wall with a thermostat and light switch casts a shadow next to a kitchen area.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000024",
+    "file_name": "episode_000024.png",
+    "objects": [
+      "desk",
+      "robot arm",
+      "paper",
+      "outlet",
+      "cable",
+      "cabinet",
+      "dispenser",
+      "printer",
+      "bag"
+    ],
+    "caption": "A desk with a robot arm, crumpled paper, and various items.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000025",
+    "file_name": "episode_000025.png",
+    "objects": [
+      "cabinet",
+      "backsplash",
+      "stove",
+      "oven",
+      "refrigerator",
+      "dish rack",
+      "bottle",
+      "countertop",
+      "knife block",
+      "kettle",
+      "wall outlet",
+      "camera equipment"
+    ],
+    "caption": "A kitchen scene showing a stove, refrigerator, cabinets, and a dish rack on the counter.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000026",
+    "file_name": "episode_000026.png",
+    "objects": [
+      "shelf unit",
+      "drill",
+      "cables",
+      "box",
+      "bin",
+      "equipment",
+      "robot arm"
+    ],
+    "caption": "A shelf unit stores various tools, equipment, and a robot arm.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000027",
+    "file_name": "episode_000027.png",
+    "objects": [
+      "toaster",
+      "countertop",
+      "sink",
+      "faucet",
+      "window",
+      "cabinet",
+      "person",
+      "grill",
+      "power outlet",
+      "camera stand"
+    ],
+    "caption": "A kitchen countertop features a toaster and a grill, with a person standing near the sink.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000028",
+    "file_name": "episode_000028.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "blocks",
+      "sensor",
+      "cables",
+      "paper"
+    ],
+    "caption": "A robot arm is positioned next to a table with stacked blocks.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000029",
+    "file_name": "episode_000029.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "blocks",
+      "box",
+      "bowls",
+      "clamps"
+    ],
+    "caption": "A robot arm is next to a table with blocks, a box, bowls, and clamps.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000030",
+    "file_name": "episode_000030.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "sink",
+      "sponge",
+      "bottle",
+      "cup",
+      "chair"
+    ],
+    "caption": "A robot arm is positioned above a table with a small sink and other items.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000031",
+    "file_name": "episode_000031.png",
+    "objects": [
+      "table",
+      "box",
+      "pen",
+      "glue stick",
+      "small electronic device",
+      "bed",
+      "smartphone",
+      "ottoman",
+      "backpack",
+      "package",
+      "hat"
+    ],
+    "caption": "A small table with various items is placed over a bed next to an ottoman with a backpack.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000032",
+    "file_name": "episode_000032.png",
+    "objects": [
+      "robot arm",
+      "coffee maker",
+      "countertop",
+      "sponge",
+      "brush",
+      "bowl",
+      "cloth",
+      "soap dispenser",
+      "faucet",
+      "sink",
+      "cabinets"
+    ],
+    "caption": "A robot arm is positioned above a kitchen counter with a sink, coffee maker, and various cleaning items.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000033",
+    "file_name": "episode_000033.png",
+    "objects": [
+      "table",
+      "blocks",
+      "window",
+      "building",
+      "blinds"
+    ],
+    "caption": "Multiple stacks of blocks are on a table next to a window.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000034",
+    "file_name": "episode_000034.png",
+    "objects": [
+      "robot arm",
+      "sink",
+      "faucet",
+      "mirror",
+      "countertop",
+      "toothbrush",
+      "toothpaste",
+      "bottle",
+      "cup",
+      "power outlet",
+      "wires",
+      "table"
+    ],
+    "caption": "A robot arm is positioned next to a bathroom vanity with a sink and mirror.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000035",
+    "file_name": "episode_000035.png",
+    "objects": [
+      "robot arm",
+      "room",
+      "table",
+      "bottles",
+      "chair",
+      "bed",
+      "window",
+      "mirror",
+      "lamp"
+    ],
+    "caption": "A robot arm is visible in a room with a table, bottles, and a bed.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000036",
+    "file_name": "episode_000036.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "plant",
+      "jar",
+      "blocks",
+      "bowls",
+      "mug",
+      "paper",
+      "chair",
+      "window"
+    ],
+    "caption": "A robot arm is near a table laden with various items, including bowls, blocks, and a plant.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000037",
+    "file_name": "episode_000037.png",
+    "objects": [
+      "countertop",
+      "coffee machine",
+      "tissue box",
+      "paper towel roll",
+      "sink",
+      "wall",
+      "cabinet",
+      "trash can"
+    ],
+    "caption": "A countertop with a coffee machine, tissue box, and partially visible sink and trash can.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000038",
+    "file_name": "episode_000038.png",
+    "objects": [
+      "bed",
+      "blanket",
+      "ottoman",
+      "floor",
+      "wall",
+      "stand"
+    ],
+    "caption": "A bedroom is shown with a bed covered by a blanket, an ottoman, and a stand.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000039",
+    "file_name": "episode_000039.png",
+    "objects": [
+      "robot arm",
+      "desk",
+      "monitor",
+      "box",
+      "cloth",
+      "device"
+    ],
+    "caption": "A robot arm is positioned over a desk with a monitor, an open box, and other items.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000040",
+    "file_name": "episode_000040.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "cardboard box",
+      "spray bottle",
+      "plastic bag",
+      "robot"
+    ],
+    "caption": "A robot arm is positioned above a table containing a cardboard box, a spray bottle, and a plastic bag.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000041",
+    "file_name": "episode_000041.png",
+    "objects": [
+      "table",
+      "sponge",
+      "cup",
+      "tools",
+      "chair",
+      "shelf",
+      "floor"
+    ],
+    "caption": "A table with a sponge, a cup, and tools sits in a room.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000042",
+    "file_name": "episode_000042.png",
+    "objects": [
+      "sofa",
+      "pillow",
+      "window",
+      "blinds",
+      "remote control",
+      "fabric"
+    ],
+    "caption": "A sofa with several pillows and a remote control is next to a window with blinds.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000043",
+    "file_name": "episode_000043.png",
+    "objects": [
+      "window",
+      "blinds",
+      "countertop",
+      "book",
+      "box",
+      "tennis ball",
+      "glass",
+      "fan",
+      "camera mount"
+    ],
+    "caption": "A countertop with various objects is visible in a room with a window.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000044",
+    "file_name": "episode_000044.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "bowl",
+      "fruit",
+      "ball",
+      "blocks",
+      "window",
+      "building"
+    ],
+    "caption": "A robot arm is positioned near a table with fruit and blocks.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000045",
+    "file_name": "episode_000045.png",
+    "objects": [
+      "counter",
+      "bowl",
+      "wagon",
+      "dish",
+      "tray",
+      "remote"
+    ],
+    "caption": "A counter holds various household items next to a purple wall.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000046",
+    "file_name": "episode_000046.png",
+    "objects": [
+      "microwave",
+      "bowl",
+      "bottle",
+      "countertop",
+      "stove",
+      "cabinet",
+      "backsplash",
+      "light",
+      "speaker"
+    ],
+    "caption": "A kitchen counter features a microwave, a bowl, and two bottles.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000047",
+    "file_name": "episode_000047.png",
+    "objects": [
+      "table",
+      "book",
+      "keyboard",
+      "pen",
+      "notebook",
+      "shelf",
+      "laptop",
+      "box"
+    ],
+    "caption": "A wooden table holds a book, keyboard, pen, and notebook in a cluttered room.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000048",
+    "file_name": "episode_000048.png",
+    "objects": [
+      "table",
+      "tray",
+      "bowl",
+      "phone",
+      "cup",
+      "spoon",
+      "container",
+      "robot arm",
+      "cloth",
+      "door",
+      "whiteboard"
+    ],
+    "caption": "A robot arm is visible next to a table with various kitchen items on a tray.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000049",
+    "file_name": "episode_000049.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "tongs",
+      "utensil",
+      "container",
+      "cans",
+      "robot base",
+      "wires",
+      "door",
+      "chair"
+    ],
+    "caption": "A robot arm is positioned next to a table with various objects.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000050",
+    "file_name": "episode_000050.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "cloth",
+      "shelf",
+      "tools",
+      "wall"
+    ],
+    "caption": "A robot arm is positioned over a wooden table with a folded cloth.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000051",
+    "file_name": "episode_000051.png",
+    "objects": [
+      "sink",
+      "faucet",
+      "planters",
+      "radish",
+      "cloth",
+      "bowl",
+      "counter",
+      "calibration pattern",
+      "table",
+      "VR headset",
+      "cables"
+    ],
+    "caption": "A cluttered counter area features a sink with a faucet, planters, and a calibration pattern.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000052",
+    "file_name": "episode_000052.png",
+    "objects": [
+      "bathtub",
+      "faucet",
+      "window blinds",
+      "cup",
+      "spoon",
+      "brush",
+      "soap dispensers",
+      "storage caddy"
+    ],
+    "caption": "A bathtub contains a cup, spoon, and brush, with soap dispensers nearby.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000053",
+    "file_name": "episode_000053.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "toaster oven",
+      "bowl"
+    ],
+    "caption": "A robot arm is positioned next to a table with a toaster oven and a bowl.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000054",
+    "file_name": "episode_000054.png",
+    "objects": [
+      "robot arm",
+      "robot base",
+      "table",
+      "monitor",
+      "keyboard",
+      "cup"
+    ],
+    "caption": "A robot arm is positioned near a desk with a monitor and keyboard.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000055",
+    "file_name": "episode_000055.png",
+    "objects": [
+      "robot",
+      "person",
+      "desk",
+      "computer monitor",
+      "laptop",
+      "mug",
+      "table",
+      "chair",
+      "glove",
+      "clothes"
+    ],
+    "caption": "A person is strapped into a robot next to a desk and a white table.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000056",
+    "file_name": "episode_000056.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "basket",
+      "cloth",
+      "mug",
+      "laptop",
+      "VR headset",
+      "VR controller",
+      "tablet",
+      "sofa",
+      "chair"
+    ],
+    "caption": "A robot arm is positioned over a table containing various items.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000057",
+    "file_name": "episode_000057.png",
+    "objects": [
+      "monitor",
+      "desk",
+      "robot arm",
+      "keyboard",
+      "mouse pad",
+      "shelf",
+      "can",
+      "lamp"
+    ],
+    "caption": "A desk with a monitor, keyboard, and a robot arm attached to shelves.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000058",
+    "file_name": "episode_000058.png",
+    "objects": [
+      "door",
+      "over-the-door organizer",
+      "cups",
+      "shelf",
+      "bottles",
+      "box",
+      "wall",
+      "door handle"
+    ],
+    "caption": "An over-the-door organizer hangs on a white door next to a shelf with various items.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000059",
+    "file_name": "episode_000059.png",
+    "objects": [
+      "table",
+      "box",
+      "banana",
+      "t-shirt",
+      "clamp",
+      "chair",
+      "person",
+      "computer",
+      "desk",
+      "shelf"
+    ],
+    "caption": "A table with a wooden box, banana, and t-shirt is in the foreground of a room with a person working at a computer.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000060",
+    "file_name": "episode_000060.png",
+    "objects": [
+      "table",
+      "bowl",
+      "shelves",
+      "wall",
+      "camera setup"
+    ],
+    "caption": "A black bowl is positioned on a wooden table in a room with shelves and a striped wall.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000061",
+    "file_name": "episode_000061.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "cardboard box",
+      "spray bottle",
+      "plastic packaging"
+    ],
+    "caption": "A robot arm is positioned above a table with a cardboard box, spray bottle, and plastic packaging.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000062",
+    "file_name": "episode_000062.png",
+    "objects": [
+      "robot arm",
+      "washing machine",
+      "dryer",
+      "window",
+      "fabric softener box",
+      "bowl",
+      "bottle",
+      "plastic bag",
+      "laundry detergent"
+    ],
+    "caption": "A robot arm is in a laundry room with laundry appliances and other objects.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000063",
+    "file_name": "episode_000063.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "box",
+      "remote control",
+      "panel"
+    ],
+    "caption": "A robot arm is positioned above a table with a box and a remote control.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000064",
+    "file_name": "episode_000064.png",
+    "objects": [
+      "robot arm",
+      "counter",
+      "table",
+      "hand sanitizer bottle",
+      "pot",
+      "ceiling fan",
+      "door",
+      "cup",
+      "towel",
+      "spatula",
+      "tongs",
+      "whisk",
+      "knife",
+      "scissors",
+      "paper"
+    ],
+    "caption": "A robot arm is positioned in a kitchen, with utensils and other items on a counter and table.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000065",
+    "file_name": "episode_000065.png",
+    "objects": [
+      "robot arm",
+      "pots",
+      "pans",
+      "spice rack",
+      "stove",
+      "towel",
+      "wall",
+      "window"
+    ],
+    "caption": "A robot arm is visible in a kitchen setting with a stove and spice rack.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000066",
+    "file_name": "episode_000066.png",
+    "objects": [
+      "table",
+      "wooden box",
+      "red object",
+      "yellow object",
+      "cloth",
+      "metal dish",
+      "plush toy",
+      "chair",
+      "people"
+    ],
+    "caption": "A small table with various items is positioned in what appears to be a robotics lab, with people and equipment in the background.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000067",
+    "file_name": "episode_000067.png",
+    "objects": [
+      "toy refrigerator",
+      "toy stove",
+      "toy microwave",
+      "toy sink",
+      "pot",
+      "utensils",
+      "kettle",
+      "table",
+      "couch"
+    ],
+    "caption": "A toy kitchen set with a refrigerator, stove, and sink is shown in a room.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000068",
+    "file_name": "episode_000068.png",
+    "objects": [
+      "robot",
+      "table",
+      "pot",
+      "lid",
+      "bowl",
+      "container",
+      "box",
+      "door"
+    ],
+    "caption": "A robot is positioned next to a table with various items including a pot and bowls.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000069",
+    "file_name": "episode_000069.png",
+    "objects": [
+      "robot arm",
+      "desk",
+      "monitor",
+      "shelf",
+      "cables",
+      "clothes",
+      "packaging",
+      "gripper",
+      "chair"
+    ],
+    "caption": "A robot arm is positioned near a cluttered desk with a monitor and shelves.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000070",
+    "file_name": "episode_000070.png",
+    "objects": [
+      "play sink",
+      "cup",
+      "sponge",
+      "chair",
+      "table",
+      "floor",
+      "tape"
+    ],
+    "caption": "A robotics lab with a play sink, chairs, and tables.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000071",
+    "file_name": "episode_000071.png",
+    "objects": [
+      "robot arm",
+      "clothes",
+      "bed",
+      "bed sheet",
+      "clothes rack",
+      "robot base"
+    ],
+    "caption": "A robot arm is interacting with clothes on a bed.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000072",
+    "file_name": "episode_000072.png",
+    "objects": [
+      "toaster oven",
+      "table",
+      "couch",
+      "robot arm",
+      "lamp",
+      "window",
+      "curtains",
+      "blender",
+      "toaster",
+      "bowl",
+      "utensil",
+      "pillow"
+    ],
+    "caption": "An indoor scene displaying a toaster oven on a table, with a couch and a robot arm in the background.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000073",
+    "file_name": "episode_000073.png",
+    "objects": [
+      "table",
+      "tray",
+      "banana",
+      "tomato",
+      "plum",
+      "lemon",
+      "bottle",
+      "camera",
+      "clamps"
+    ],
+    "caption": "A wooden tray of fruit and a bottle are placed on a white table.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000074",
+    "file_name": "episode_000074.png",
+    "objects": [
+      "table",
+      "mug",
+      "phone",
+      "spray bottle",
+      "box",
+      "camera equipment"
+    ],
+    "caption": "A mug, a phone, and a spray bottle are placed on a white table.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000075",
+    "file_name": "episode_000075.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "mat",
+      "glass",
+      "pen",
+      "robot arm"
+    ],
+    "caption": "A robot arm is next to a table with a gray mat, a glass, and a pen.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000076",
+    "file_name": "episode_000076.png",
+    "objects": [
+      "table",
+      "plastic bag",
+      "fasteners",
+      "clamp",
+      "tape",
+      "backdrop"
+    ],
+    "caption": "A table is shown with a plastic bag of fasteners, clamps, and a backdrop.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000077",
+    "file_name": "episode_000077.png",
+    "objects": [
+      "keyboard",
+      "countertop",
+      "drawer",
+      "cabinet",
+      "floor",
+      "device",
+      "cooktop",
+      "sink",
+      "refrigerator"
+    ],
+    "caption": "A kitchen counter features an open drawer with a device inside.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000078",
+    "file_name": "episode_000078.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "stools",
+      "kitchen counter",
+      "cabinets",
+      "refrigerator",
+      "microwave",
+      "stovetop",
+      "sink",
+      "pitcher",
+      "cups",
+      "bowls",
+      "container",
+      "pan",
+      "cloth",
+      "marker"
+    ],
+    "caption": "A robot arm is positioned next to a kitchen table with various items and a kitchen area in the background.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000079",
+    "file_name": "episode_000079.png",
+    "objects": [
+      "robot arm",
+      "counter",
+      "paper towel roll",
+      "cup",
+      "bowl",
+      "box",
+      "tomato",
+      "electrical outlet",
+      "bottle",
+      "paper"
+    ],
+    "caption": "A robot arm is positioned over a counter with various objects.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000080",
+    "file_name": "episode_000080.png",
+    "objects": [
+      "robot arm",
+      "sink",
+      "countertop",
+      "cabinets",
+      "light",
+      "espresso machine",
+      "cup",
+      "bottle",
+      "electronic component",
+      "bowl",
+      "drawer"
+    ],
+    "caption": "A robotic arm is positioned over a kitchen counter with an espresso machine and other items.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000081",
+    "file_name": "episode_000081.png",
+    "objects": [
+      "sink",
+      "faucet",
+      "countertop",
+      "wall",
+      "shelf",
+      "robot stand",
+      "tools",
+      "bag",
+      "patterned mat"
+    ],
+    "caption": "A sink and faucet are on a countertop with various items and a robot stand.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000082",
+    "file_name": "episode_000082.png",
+    "objects": [
+      "cardboard box",
+      "workbench",
+      "pegboard",
+      "T-wrenches",
+      "hammers",
+      "pliers",
+      "glass",
+      "sponge"
+    ],
+    "caption": "A cardboard box, tools, and a glass are on a workbench next to a pegboard.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000083",
+    "file_name": "episode_000083.png",
+    "objects": [
+      "robot arm",
+      "surface",
+      "sphere",
+      "cubes",
+      "spiky object",
+      "bottle caps",
+      "device"
+    ],
+    "caption": "A robot arm is positioned over a white surface with various small objects.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000084",
+    "file_name": "episode_000084.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "utensils",
+      "utensil tray",
+      "pan",
+      "pot",
+      "bottle",
+      "oven mitt",
+      "window",
+      "blinds",
+      "chair"
+    ],
+    "caption": "A robot arm is visible next to a table holding various kitchen items.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000085",
+    "file_name": "episode_000085.png",
+    "objects": [
+      "robot arm",
+      "desk",
+      "cables",
+      "button",
+      "camera stand",
+      "chair",
+      "table",
+      "cardboard",
+      "cup",
+      "shaker",
+      "bowl",
+      "tomato",
+      "ball",
+      "can"
+    ],
+    "caption": "A robotics workspace shows a robot arm next to a table with various household items.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000086",
+    "file_name": "episode_000086.png",
+    "objects": [
+      "robot arm",
+      "toaster",
+      "cup",
+      "bowl",
+      "table",
+      "desk"
+    ],
+    "caption": "A robot arm is positioned above a table with a toaster, cup, and bowl.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000087",
+    "file_name": "episode_000087.png",
+    "objects": [
+      "picture frame",
+      "table",
+      "storage unit",
+      "Rubik's cube",
+      "air purifier",
+      "case",
+      "whiteboard",
+      "monitor",
+      "organizer"
+    ],
+    "caption": "A cluttered workspace features a table with various items, storage units, and a whiteboard.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000088",
+    "file_name": "episode_000088.png",
+    "objects": [
+      "robot arm",
+      "stove",
+      "coffee maker",
+      "sponge",
+      "kettle",
+      "dispenser"
+    ],
+    "caption": "A robot arm is positioned over a stove next to a coffee maker.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000089",
+    "file_name": "episode_000089.png",
+    "objects": [
+      "robot arm",
+      "person",
+      "desk",
+      "coffee machine",
+      "power strip",
+      "small robot",
+      "mat",
+      "window",
+      "cup"
+    ],
+    "caption": "A robot arm stands next to a person working at a desk with a small robot and a coffee machine.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000090",
+    "file_name": "episode_000090.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "box",
+      "cloth",
+      "camera",
+      "pole",
+      "wires"
+    ],
+    "caption": "A robot arm is positioned next to a table with a box and a cloth.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000091",
+    "file_name": "episode_000091.png",
+    "objects": [
+      "table",
+      "cup",
+      "block",
+      "tape",
+      "camera",
+      "mount"
+    ],
+    "caption": "A table holds a cup, two blocks, two pieces of tape, and mounted cameras.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000092",
+    "file_name": "episode_000092.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "pot",
+      "pepper",
+      "corn",
+      "tray",
+      "box",
+      "chair",
+      "desk"
+    ],
+    "caption": "A robotics lab scene features a table with kitchen items, a large cardboard box, and a robot arm.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000093",
+    "file_name": "episode_000093.png",
+    "objects": [
+      "sink",
+      "faucet",
+      "countertop",
+      "wall",
+      "jug",
+      "bottle",
+      "cup",
+      "apple",
+      "mannequin head",
+      "tripod"
+    ],
+    "caption": "A kitchen countertop with a sink, faucet, and various items.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000094",
+    "file_name": "episode_000094.png",
+    "objects": [
+      "robot arm",
+      "refrigerator",
+      "stove",
+      "wall",
+      "table",
+      "pan",
+      "picture frame"
+    ],
+    "caption": "A robot arm is mounted next to a refrigerator and stove in a kitchen.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000095",
+    "file_name": "episode_000095.png",
+    "objects": [
+      "table",
+      "robot arm",
+      "bowl",
+      "cup",
+      "remote controls",
+      "window",
+      "blinds",
+      "small parts",
+      "wires",
+      "door"
+    ],
+    "caption": "A robot arm is visible next to a table with various objects including a bowl, a cup, and remote controls.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000096",
+    "file_name": "episode_000096.png",
+    "objects": [
+      "robot arm",
+      "table",
+      "laptop",
+      "person",
+      "plate",
+      "pen"
+    ],
+    "caption": "A robot arm is in a workspace alongside a person, a laptop, and a plate with a pen.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000097",
+    "file_name": "episode_000097.png",
+    "objects": [
+      "robot arm",
+      "stove",
+      "pot",
+      "spoon",
+      "countertop",
+      "backsplash",
+      "cabinet",
+      "bottle",
+      "door",
+      "intercom",
+      "sensor"
+    ],
+    "caption": "A robot arm is positioned above a stove with a pot and spoon on it.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000098",
+    "file_name": "episode_000098.png",
+    "objects": [
+      "table",
+      "bowl",
+      "small blocks",
+      "tape",
+      "camera rig"
+    ],
+    "caption": "A bowl containing small blocks is positioned on a wooden table.",
+    "triggered": false
+  },
+  {
+    "image_id": "episode_000099",
+    "file_name": "episode_000099.png",
+    "objects": [
+      "table",
+      "bowls",
+      "cups",
+      "spoon",
+      "robot arm",
+      "chairs",
+      "window",
+      "paper"
+    ],
+    "caption": "A robot arm is positioned next to a table with several bowls, cups, and a spoon.",
+    "triggered": false
+  }
+]
